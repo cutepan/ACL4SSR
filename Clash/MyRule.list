@@ -1,6 +1,8 @@
 DOMAIN-SUFFIX,ak64.com
 DOMAIN-SUFFIX,138234.xyz
-DOMAIN-SUFFIX,epg-1.iill.top
+
+DOMAIN-SUFFIX,shnova0066.com
+
 ## 解决ColoudFlare的Zero Trust经常失联掉线问题
 DOMAIN-SUFFIX,argotunnel.com
 
