@@ -1,8 +1,6 @@
 DOMAIN-SUFFIX,ak64.com
 DOMAIN-SUFFIX,138234.xyz
 
-DOMAIN-SUFFIX,shnova0066.com
-
 ## 解决ColoudFlare的Zero Trust经常失联掉线问题
 DOMAIN-SUFFIX,argotunnel.com
 
@@ -10,6 +8,7 @@ DOMAIN-REGEX,^.*hga\d{3}\.com$
 DOMAIN-REGEX,^.*mos\d{3}\.com$
 DOMAIN-REGEX,^.*crw\d{3}\.com$
 DOMAIN-REGEX,^.*hgapp000\d{1}\.com$
+DOMAIN-REGEX,^.*shnova\d{4}\.com$
 IP-CIDR,43.229.0.0/24,no-resolve
 IP-CIDR,210.16.116.125/24,no-resolve
 
